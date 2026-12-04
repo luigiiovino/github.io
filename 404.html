@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Luigi Iovino</title>
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    /* Visitors arriving from links to the old site go to the matching section */
+    (function () {
+      var p = window.location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").toLowerCase();
+      var map = {
+        "/research": "/main.html#research",
+        "/teaching": "/main.html#teaching",
+        "/about": "/main.html#about",
+        "/home": "/",
+        "/pagecv": "/cv.pdf"
+      };
+      if (map[p]) window.location.replace(map[p]);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="color-band" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="header-inner">
+      <a class="brand" href="/">Luigi Iovino</a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="/main.html#about">About</a>
+        <a href="/main.html#research">Research</a>
+        <a href="/main.html#erc">ERC project</a>
+        <a href="/main.html#teaching">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="wrap">
+      <h1 class="section-title">Page not found</h1>
+      <p>This address doesn’t exist on the site. All papers are listed under <a href="/main.html#research">Research</a>.</p>
+    </div>
+  </main>
+</body>
+</html>

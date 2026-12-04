@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Shown until images/painting.jpg is added. An abstract "fan chart":
+       a past path, a widening fan of forecasts, and the path that actually happened. -->
+  <defs>
+    <filter id="brush" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/>
+      <feColorMatrix values="0 0 0 0 0.1  0 0 0 0 0.12  0 0 0 0 0.25  0 0 0 0.09 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#e9edf7"/>
+
+  <g filter="url(#brush)" fill="#1e3fae">
+    <path opacity="0.14" d="M560 330 C 760 300, 960 160, 1240 40 L 1240 900 C 980 760, 780 400, 560 330 Z"/>
+    <path opacity="0.17" d="M560 330 C 770 305, 980 210, 1240 140 L 1240 760 C 990 660, 790 390, 560 330 Z"/>
+    <path opacity="0.22" d="M560 330 C 780 315, 1000 260, 1240 230 L 1240 620 C 1000 560, 800 380, 560 330 Z"/>
+    <path opacity="0.30" d="M560 330 C 790 325, 1020 310, 1240 310 L 1240 500 C 1020 470, 800 360, 560 330 Z"/>
+  </g>
+
+  <path filter="url(#brush)" d="M-20 420 C 80 400, 120 300, 220 330 S 360 420, 430 360 S 520 320, 560 330"
+        fill="none" stroke="#1d1d1f" stroke-width="9" stroke-linecap="round"/>
+
+  <path filter="url(#brush)" d="M560 330 C 620 300, 660 250, 730 255 S 840 170, 920 195 S 1040 110, 1110 130 S 1200 80, 1240 70"
+        fill="none" stroke="#d9472b" stroke-width="12" stroke-linecap="round"/>
+
+  <circle cx="560" cy="330" r="26" fill="#e0a526" filter="url(#brush)"/>
+
+  <rect width="1200" height="900" filter="url(#grain)"/>
+</svg>
